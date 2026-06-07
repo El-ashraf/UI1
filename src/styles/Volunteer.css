@@ -1,0 +1,180 @@
+/* VOLUNTEER PAGE */
+.volunteer-hero-content {
+  position: relative; z-index: 1;
+  padding: 100px 0 120px;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: end;
+  gap: 60px;
+}
+.vol-big-num {
+  font-family: var(--font-display);
+  font-size: clamp(80px, 18vw, 160px);
+  font-weight: 900;
+  font-style: italic;
+  color: rgba(255,255,255,0.04);
+  line-height: 1;
+  user-select: none;
+  flex-shrink: 0;
+}
+
+/* Volunteer intro */
+.volunteer-intro { background: var(--clr-cream); padding: 100px 0; }
+.volunteer-split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: start;
+}
+.vol-img-frame {
+  position: relative;
+}
+.vol-img-main {
+  border-radius: var(--r-xl);
+  overflow: hidden;
+  aspect-ratio: 4/5;
+  box-shadow: var(--shadow-deep);
+}
+.vol-img-main img { width: 100%; height: 100%; object-fit: cover; }
+/* Accent corner */
+.vol-img-frame::after {
+  content: '';
+  position: absolute;
+  bottom: -16px; left: -16px;
+  width: 60%; height: 60%;
+  background: linear-gradient(135deg, var(--clr-coral), var(--clr-gold));
+  border-radius: var(--r-xl);
+  z-index: -1;
+  opacity: 0.4;
+}
+/* Counter badge */
+.vol-badge {
+  position: absolute;
+  top: 28px; right: -20px;
+  background: var(--clr-ink);
+  color: var(--clr-white);
+  border-radius: var(--r-lg);
+  padding: 20px 24px;
+  z-index: 2;
+  box-shadow: var(--shadow-deep);
+  text-align: center;
+}
+.vol-badge-num {
+  font-family: var(--font-display);
+  font-size: 2rem; font-weight: 900;
+  color: var(--clr-gold); line-height: 1; display: block;
+}
+.vol-badge-txt { font-size: 0.72rem; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; opacity: 0.7; margin-top: 4px; }
+
+.vol-text-col h2 {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 900;
+  line-height: 1.1;
+  letter-spacing: -0.5px;
+  margin-bottom: 20px;
+}
+.vol-text-col h2 em { font-style: italic; color: var(--clr-coral); }
+.vol-text-col p { color: var(--clr-ink-light); line-height: 1.82; font-size: 1.02rem; margin-bottom: 14px; }
+.vol-benefits { display: flex; flex-direction: column; gap: 12px; margin: 24px 0 32px; }
+.vol-benefit {
+  display: flex; align-items: center; gap: 12px;
+  background: var(--clr-white); border-radius: var(--r-md);
+  padding: 12px 16px;
+  box-shadow: var(--shadow-soft);
+  font-weight: 600; font-size: 0.92rem;
+  color: var(--clr-ink);
+  transition: all var(--ease);
+}
+.vol-benefit:hover { transform: translateX(6px); border-left: 3px solid var(--clr-coral); }
+.vol-benefit-icon { font-size: 1.1rem; flex-shrink: 0; }
+
+/* Roles */
+.roles-section { background: var(--clr-ink); padding: 100px 0; }
+.roles-header { margin-bottom: 56px; }
+.roles-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2px;
+}
+.role-card {
+  padding: 40px 32px;
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.07);
+  transition: all var(--ease);
+  position: relative;
+  overflow: hidden;
+}
+.role-card::after {
+  content: '';
+  position: absolute;
+  top: 0; right: 0; bottom: 0;
+  width: 3px;
+  background: var(--clr-coral);
+  transform: scaleY(0);
+  transform-origin: bottom;
+  transition: transform var(--ease);
+}
+.role-card:hover { background: rgba(244,109,82,0.06); }
+.role-card:hover::after { transform: scaleY(1); }
+.role-icon {
+  width: 52px; height: 52px;
+  background: rgba(255,255,255,0.06);
+  border-radius: var(--r-md);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.6rem;
+  margin-bottom: 20px;
+}
+.role-title {
+  font-family: var(--font-display);
+  font-size: 1.15rem; font-weight: 700;
+  color: var(--clr-white); margin-bottom: 10px;
+}
+.role-card p { font-size: 0.88rem; color: rgba(255,255,255,0.55); line-height: 1.75; }
+
+/* Volunteer form */
+.volunteer-form-section { background: var(--clr-cream); padding: 100px 0; }
+.vol-form-layout {
+  display: grid; grid-template-columns: 1fr 1.4fr; gap: 64px; align-items: start; margin-top: 56px;
+}
+.vol-form-info h3 {
+  font-family: var(--font-display);
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  font-weight: 900; font-style: italic;
+  color: var(--clr-ink); margin-bottom: 16px;
+  letter-spacing: -0.3px; line-height: 1.2;
+}
+.vol-form-info p { color: var(--clr-ink-light); line-height: 1.8; font-size: 0.97rem; margin-bottom: 28px; }
+.vol-info-stats { display: flex; flex-direction: column; gap: 16px; }
+.vol-info-stat {
+  display: flex; align-items: center; gap: 16px;
+  padding: 16px 20px;
+  background: var(--clr-white); border-radius: var(--r-md);
+  box-shadow: var(--shadow-soft);
+}
+.vis-num {
+  font-family: var(--font-display);
+  font-size: 1.8rem; font-weight: 900;
+  color: var(--clr-coral); line-height: 1; flex-shrink: 0; min-width: 60px;
+}
+.vis-txt { font-size: 0.85rem; color: var(--clr-ink-light); line-height: 1.4; font-weight: 500; }
+.vol-form-box {
+  background: var(--clr-white);
+  border-radius: var(--r-xl);
+  padding: 48px 44px;
+  box-shadow: var(--shadow-mid);
+  border: 1px solid rgba(17,17,24,0.06);
+}
+.vform { display: flex; flex-direction: column; gap: 20px; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+
+@media (max-width: 900px) {
+  .volunteer-hero-content { grid-template-columns: 1fr; }
+  .vol-big-num { display: none; }
+  .volunteer-split { grid-template-columns: 1fr; }
+  .vol-img-main  { aspect-ratio: 16/9; }
+  .roles-grid    { grid-template-columns: 1fr; }
+  .vol-form-layout { grid-template-columns: 1fr; }
+  .vol-form-box { padding: 32px 24px; }
+  .form-row { grid-template-columns: 1fr; }
+}
